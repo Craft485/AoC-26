@@ -12,5 +12,8 @@
   "type": "module",
   "devDependencies": {
     "@types/node": "^26.6.11"
+  },
+  "dependencies": {
+    "tsx": "^4.23.15"
   }
 }
